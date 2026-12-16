@@ -42,7 +42,7 @@ namespace Assignment
             {
                 for (int n = 1; n <= 4; n++)
                 {
-                    sum += k * n;
+                    sum += k + n;
                 }
             }
 
