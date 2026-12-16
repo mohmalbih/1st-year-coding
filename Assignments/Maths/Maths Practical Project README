@@ -1,0 +1,23 @@
+# Mathematics for Computer Science
+## Practical Project: Matrix Operations
+
+**Author:** Mohamed Mohamed Abukhalil Albih (Section 40)  
+**Language:** C#
+
+### Task
+Write a program that reads matrices from the user and performs the following operations:
+1. **Addition:** Compute $A + B$.
+2. **Multiplication:** Compute $A \times B$.
+3. **Transpose:** Compute the transpose of $A$.
+4. **Symmetric Check:** Decide whether $A$ is symmetric or not.
+
+If an operation cannot be done because of the matrix sizes, the program should print a clear message.
+
+### Notes
+- Write each operation yourself using loops; do not use ready-made matrix libraries.
+- Test your program on the examples from the lecture.
+
+### Report Requirements
+- Individual project.
+- Include the source code and screenshots of the program running.
+- Include full name and student ID on the report.
