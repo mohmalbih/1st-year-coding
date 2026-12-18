@@ -197,9 +197,9 @@ namespace Assignment
                         {
                             bool symmetric = true;
 
-                            for (int i = 0; i < columns1; i++)
+                            for (int i = 0; i < rows1; i++)
                             {
-                                for (int j = 0; j < rows1; j++)
+                                for (int j = 0; j < columns1; j++)
                                 {
                                     if (matrix1[i, j] != matrix1[j, i])
                                     {
