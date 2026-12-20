@@ -27,7 +27,7 @@ namespace Assignment
             {
                 for (int j = 0; j < columns1; j++)
                 {
-                    Console.Write($"{matrix1[i, j]} ");
+                    Console.Write($"{matrix1[i, j]}\t");
 
                 }
                 Console.WriteLine();
@@ -56,7 +56,7 @@ namespace Assignment
             {
                 for (int j = 0; j < columns2; j++)
                 {
-                    Console.Write($"{matrix2[i, j]} ");
+                    Console.Write($"{matrix2[i, j]}\t");
 
                 }
                 Console.WriteLine();
@@ -67,7 +67,7 @@ namespace Assignment
             //Operations
             while (true)
             {
-                
+
                 Console.Write("1. Addition\r\n2. Multiplication\r\n3. Transpose\r\n4. Symmetric check\r\n5. Exit\r\nPlease choose an operation: ");
                 int operation = int.Parse(Console.ReadLine());
                 Console.WriteLine();
@@ -83,7 +83,7 @@ namespace Assignment
                             for (int j = 0; j < columns1; j++)
                             {
                                 double sum = matrix1[i, j] + matrix2[i, j];
-                                Console.Write($"{sum} ");
+                                Console.Write($"{sum}\t");
                             }
                             Console.WriteLine();
                         }
@@ -118,7 +118,7 @@ namespace Assignment
                         {
                             for (int j = 0; j < columns2; j++)
                             {
-                                Console.Write($"{multiplication[i, j]} ");
+                                Console.Write($"{multiplication[i, j]}\t");
                             }
                             Console.WriteLine();
                         }
@@ -150,7 +150,7 @@ namespace Assignment
                         {
                             for (int j = 0; j < rows1; j++)
                             {
-                                Console.Write($"{transpose1[i, j]} ");
+                                Console.Write($"{transpose1[i, j]}\t");
                             }
                             Console.WriteLine();
                         }
@@ -169,7 +169,7 @@ namespace Assignment
                         {
                             for (int j = 0; j < rows2; j++)
                             {
-                                Console.Write($"{transpose2[i, j]} ");
+                                Console.Write($"{transpose2[i, j]}\t");
                             }
                             Console.WriteLine();
                         }
@@ -232,9 +232,9 @@ namespace Assignment
                         {
                             bool symmetric = true;
 
-                            for (int i = 0; i < columns2; i++)
+                            for (int i = 0; i < rows2; i++)
                             {
-                                for (int j = 0; j < rows2; j++)
+                                for (int j = 0; j < columns2; j++)
                                 {
                                     if (matrix2[i, j] != matrix2[j, i])
                                     {
@@ -263,7 +263,7 @@ namespace Assignment
                     }
                     Console.WriteLine();
                 }
-                
+
                 //Exiting
                 else if (operation == 5)
                 {
