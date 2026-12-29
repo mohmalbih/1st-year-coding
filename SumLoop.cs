@@ -14,6 +14,12 @@ while (true)
     sum += num;
 }
 
-double average = (double)sum / count;
-
-Console.WriteLine($"Count: {count}, Sum: {sum}, Average: {average}");
+if (count > 0)
+{
+    double average = (double)sum / count;
+    Console.WriteLine($"Count: {count}, Sum: {sum}, Average: {average}");
+}
+else
+{
+    Console.WriteLine("No numbers were entered.");
+}
